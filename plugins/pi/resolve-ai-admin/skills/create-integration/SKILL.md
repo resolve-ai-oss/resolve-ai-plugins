@@ -53,7 +53,8 @@ The exact `connection` schema depends on the integration. To learn it, ask Resol
 
 **OAuth / app-install:** Tell the user to use the Resolve UI:
 
-- Slack / MS Teams → Resolve console → Integrations → Add → choose the app and complete the OAuth handshake.
+- Slack → Resolve console → Integrations → Add → choose the app and complete the OAuth handshake.
+- MS Teams → Resolve console → Integrations → Add → Microsoft Teams, then a Global, Teams, or Cloud Application Administrator of the Microsoft tenant signs in. Other accounts are refused.
 - GitHub / GitHub Enterprise → install the Resolve GitHub App via the UI.
 - `mcp*` integrations (MCP-flavored Resolve connectors) → use their dedicated setup flow in the UI.
 
