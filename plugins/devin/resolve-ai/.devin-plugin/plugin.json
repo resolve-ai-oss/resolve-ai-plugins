@@ -1,0 +1,13 @@
+{
+  "name": "resolve-ai",
+  "displayName": "Resolve",
+  "version": "0.2.1",
+  "description": "Use Resolve for investigations, incidents, and production context.",
+  "author": {
+    "name": "ResolveAI"
+  },
+  "homepage": "https://resolve.ai",
+  "repository": "https://github.com/resolve-ai-oss/resolve-ai-plugins",
+  "logo": "assets/resolve-logo.png",
+  "keywords": ["sre", "investigations", "incidents"]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "resolve": {
+      "url": "https://agent.resolve.ai/mcp/v2",
+      "tokenScope": "user",
+      "description": "Investigations, alerts, and production context"
+    }
+  }
+}

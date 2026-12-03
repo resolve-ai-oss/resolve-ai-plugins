@@ -1,0 +1,18 @@
+{
+  "name": "resolve-ai-admin",
+  "displayName": "Resolve Admin",
+  "version": "0.2.0",
+  "description": "Administrator skills for managing Resolve integrations and teams: create, debug, and configure satellite-backed sources, and set up teams.",
+  "author": {
+    "name": "ResolveAI"
+  },
+  "homepage": "https://resolve.ai",
+  "logo": "assets/resolve-logo.png",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/resolve-ai-oss/resolve-ai-plugins.git",
+      "path": "plugins/devin/resolve-ai"
+    }
+  ]
+}
