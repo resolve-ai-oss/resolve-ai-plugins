@@ -3,7 +3,7 @@ Copyright 2026 Resolve AI, Inc.
 SPDX-License-Identifier: Apache-2.0
 -->
 
-# Resolve AI Plugin Guidance
+# ResolveAI Plugin Guidance
 
 ## Skill vs Tool Description Boundary
 

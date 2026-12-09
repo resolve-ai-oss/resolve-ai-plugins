@@ -15,13 +15,13 @@ SPDX-License-Identifier: Apache-2.0
     />
     <img
       src="./assets/resolve-logo-light.svg"
-      alt="Resolve AI"
+      alt="ResolveAI"
       width="72"
     />
   </picture>
 </p>
 
-<h1 align="center">Resolve AI</h1>
+<h1 align="center">ResolveAI</h1>
 
 <p align="center">
   <strong>Machines on call for humans.</strong>
@@ -31,9 +31,13 @@ SPDX-License-Identifier: Apache-2.0
   AI agents that run your software, so your engineers can get back to building — now inside Claude Code, Codex, Cursor, Devin, and Pi.
 </p>
 
+<p align="center">
+  <a href="https://resolve.ai">resolve.ai</a> · <a href="https://docs.resolve.ai/ai-assistant-plugins">Plugin docs</a>
+</p>
+
 ---
 
-Resolve is an AI SRE for production. Its agents join every on-call rotation to triage and investigate alerts, work alongside your engineers to get to root cause and fix, and capture the tribal knowledge of your systems along the way — trusted by world-class engineering teams to drive up to **5× faster MTTR**.
+Resolve is an AI SRE for production. Its agents join every on-call rotation to triage and investigate alerts, work alongside your engineers to get to root cause and fix, and capture the tribal knowledge of your systems along the way — trusted by engineering teams at Coinbase, DoorDash, Zscaler, Salesforce, and MSCI ([customer stories](https://resolve.ai/customers)).
 
 This plugin brings that into your coding agent over MCP: open and steer investigations, ask follow-up questions, pull production context, and turn root-cause findings into pull requests without leaving your editor.
 

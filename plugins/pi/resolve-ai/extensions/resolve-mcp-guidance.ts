@@ -5,7 +5,7 @@
 
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent"
 
-const RESOLVE_MCP_GUIDANCE = `Resolve AI Pi integration:
+const RESOLVE_MCP_GUIDANCE = `ResolveAI Pi integration:
 - Resolve skills are written around a $ARGUMENTS placeholder, but Pi does not substitute it. Pi appends any text typed after the skill command as the user's input, so treat that trailing text as $ARGUMENTS wherever a skill refers to it; only follow the "empty arguments" branch when no such text was provided.
 - Resolve skills refer to other Resolve skills with host namespaces like resolve-ai:ask or resolve-ai-admin:debug-integration. In Pi, those handoffs mean the un-namespaced Pi skill command /skill:<name>, for example /skill:ask or /skill:debug-integration.
 - Resolve skills refer to Resolve MCP tools by their MCP names, such as list_alerts, list_investigations, get_investigation, ask, start_investigation, steer_investigation, read_file, upload_attachment, and submit_feedback.
