@@ -283,7 +283,7 @@ Open the printed link on your laptop, choose **On another machine**, then paste 
 | `prod-context`   | Pull production context before implementing a risky code, infra, config, or migration change.         |
 | `steer`          | Send a finding, hypothesis, or directive into an active Resolve investigation.                        |
 
-The underlying MCP tools include `get_investigation`, `start_investigation`, `ask`, `get_chat`, `list_chats`, `list_investigations`, `list_alerts`, `steer_investigation`, `read_file`, `upload_attachment`, and `submit_feedback`, plus `list_issues`, `search_issues`, `get_issue`, `edit_issue` and `link_issue` for orgs with Issues enabled.
+The underlying MCP tools include `get_investigation`, `start_investigation`, `ask`, `get_chat`, `list_chats`, `list_investigations`, `list_alerts`, `steer_investigation`, `read_file`, `upload_attachment`, and `submit_feedback`, plus `list_issues`, `get_issue`, `edit_issue` and `link_issue` for orgs with Issues enabled.
 
 ## Live Progress
 
